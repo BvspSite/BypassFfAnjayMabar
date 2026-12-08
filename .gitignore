@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+auth_api/keys/api_private.pem
+
+# Local databases & uploads
+auth_api/licenses.db
+auth_api/licenses.db-wal
+auth_api/licenses.db-shm
+auth_api/uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+web_frontend/node_modules/
+web_frontend/dist/
+web_frontend/dist-ssr/
+*.local
+
+# C++ / Visual Studio / CMake builds
+console/build/
+dll/x64/
+dll/.vs/
+*.user
+*.suo
+*.log
